@@ -1,0 +1,9 @@
+node_modules
+*.log
+.DS_Store
+my-typescript-app/node_modules
+client/node_modules
+server/node_modules
+/dist
+build
+.env
